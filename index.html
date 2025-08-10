@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LetterApp - Quiz</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    select, button { padding: 8px; margin: 5px 0; }
+    .question { margin: 15px 0; }
+    .progress { height: 20px; background: #eee; margin: 10px 0; }
+    .progress-bar { height: 100%; background: #4caf50; width: 0%; }
+  </style>
+</head>
+<body>
+  <h1>LetterApp - Lezioni e Quiz</h1>
+  <label for="lessonSelect">Seleziona lezione:</label>
+  <select id="lessonSelect"></select>
+  <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+  <div id="quizContainer"></div>
+  <button id="printBtn">📄 Stampa PDF</button>
+
+<script>
+let lessons = [];
+let currentLesson = null;
+
+async function loadLessons() {
+  const res = await fetch('lessons_quiz.json');
+  lessons = await res.json();
+  const select = document.getElementById('lessonSelect');
+  lessons.forEach((lesson, idx) => {
+    const opt = document.createElement('option');
+    opt.value = idx;
+    opt.textContent = lesson.titolo;
+    select.appendChild(opt);
+  });
+  select.addEventListener('change', () => showLesson(select.value));
+  showLesson(0);
+}
+
+function showLesson(idx) {
+  currentLesson = lessons[idx];
+  const container = document.getElementById('quizContainer');
+  container.innerHTML = '';
+  const saved = JSON.parse(localStorage.getItem(currentLesson.id) || '{}');
+
+  currentLesson.quiz.forEach((q, qi) => {
+    const div = document.createElement('div');
+    div.className = 'question';
+    const p = document.createElement('p');
+    p.textContent = q.n + '. ' + q.q;
+    div.appendChild(p);
+
+    q.options.forEach((opt, oi) => {
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'q' + qi;
+      input.value = oi;
+      if (saved[qi] == oi) input.checked = true;
+      input.addEventListener('change', () => {
+        saved[qi] = oi;
+        localStorage.setItem(currentLesson.id, JSON.stringify(saved));
+        updateProgress();
+      });
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(' ' + opt));
+      div.appendChild(label);
+      div.appendChild(document.createElement('br'));
+    });
+    container.appendChild(div);
+  });
+  updateProgress();
+}
+
+function updateProgress() {
+  const saved = JSON.parse(localStorage.getItem(currentLesson.id) || '{}');
+  const total = currentLesson.quiz.length;
+  const answered = Object.keys(saved).length;
+  const percent = Math.round((answered / total) * 100);
+  document.getElementById('progressBar').style.width = percent + '%';
+}
+
+document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+loadLessons();
+</script>
+</body>
+</html>

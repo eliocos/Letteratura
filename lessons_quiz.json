@@ -1,0 +1,1233 @@
+[
+  {
+    "id": "la-nascita-delle-lingue-neo-latine",
+    "titolo": "La nascita delle lingue neo-latine",
+    "fonte_pagina": 5,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "Quale lingua è alla base delle lingue neo-latine?",
+        "options": [
+          "Greco",
+          "Latino popolare",
+          "Arabo",
+          "Latino classico"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "Quale delle seguenti lingue non fa parte delle lingue neo-latine?",
+        "options": [
+          "Italiano",
+          "Francese",
+          "Tedesco",
+          "Rumeno"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 3,
+        "q": "Quale poema nazionale sorse in Spagna intorno al XII secolo?",
+        "options": [
+          "La Chanson de Roland",
+          "Cantar de mio Cid",
+          "La Canzone dei Nibelunghi",
+          "La Divina Commedia"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 4,
+        "q": "Quale poema epico narra le gesta di Carlo Magno e dei suoi paladini?",
+        "options": [
+          "La Chanson de Roland",
+          "Il ciclo bretone",
+          "La Canzone dei Nibelunghi",
+          "L'indovinello veronese"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 5,
+        "q": "In quale ciclo letterario appare il personaggio di re Artù?",
+        "options": [
+          "Ciclo carolingio",
+          "Ciclo bretone",
+          "Ciclo dei cavalieri antichi",
+          "Ciclo di Sigfrido"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 6,
+        "q": "Qual è il tema dominante dei romanzi cavallereschi del ciclo bretone?",
+        "options": [
+          "Guerra e onore",
+          "Avventura e amore cortese",
+          "Potere e ricchezza",
+          "Religione e fede"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 7,
+        "q": "Quale lingua rimase la lingua ufficiale degli intellettuali per molti secoli in Europa?",
+        "options": [
+          "Tedesco",
+          "Francese",
+          "Latino",
+          "Inglese"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 8,
+        "q": "Quale evento segnò l'inizio dell'abbandono del latino come lingua ufficiale nell'Europa",
+        "options": [
+          "La caduta dell'Impero Romano",
+          "La Riforma protestante",
+          "La scoperta dell'America",
+          "Il Concilio di Trento"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 9,
+        "q": "Quale fu l'ultimo concilio che sancì l'uso del latino nella Chiesa cattolica?",
+        "options": [
+          "Concilio di Trento",
+          "Concilio di Nicea",
+          "Concilio Vaticano II",
+          "Concilio di Costantinopoli"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 10,
+        "q": "Quale delle seguenti opere appartiene alla letteratura francese?",
+        "options": [
+          "Divina Commedia",
+          "Cantar de mio Cid",
+          "Canzone dei Nibelunghi",
+          "Chanson de Roland"
+        ],
+        "correctIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "san-francesco-e-la-letteratura-religiosa",
+    "titolo": "San Francesco e la letteratura religiosa",
+    "fonte_pagina": 11,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "Chi fu il fondatore dell'ordine dei frati minori?",
+        "options": [
+          "San Tommaso d'Aquino",
+          "San Francesco d'Assisi",
+          "Jacopone da Todi",
+          "San Benedetto"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "In quale anno San Francesco ottenne il riconoscimento ufficiale della Regola?",
+        "options": [
+          "1209",
+          "1215",
+          "1223",
+          "1226"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 3,
+        "q": "Quali sono gli ideali principali di San Francesco?",
+        "options": [
+          "Potere e ricchezza",
+          "Umiltà, povertà, castità",
+          "Sapienza e forza",
+          "Fede e avventura"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 4,
+        "q": "Come si chiama l'opera poetica più celebre di San Francesco?",
+        "options": [
+          "La Divina Commedia",
+          "Il Cantico delle Creature",
+          "La Chanson de Roland",
+          "Cantar de mio Cid"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 5,
+        "q": "Quale concetto rappresenta il sole nel Cantico delle Creature?",
+        "options": [
+          "Il potere dell'uomo",
+          "La gloria di Dio",
+          "La speranza dei poveri",
+          "La forza della natura"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 6,
+        "q": "Chi è il destinatario principale delle lodi nel Cantico delle Creature?",
+        "options": [
+          "La natura",
+          "Gli uomini",
+          "Dio",
+          "La Chiesa"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 7,
+        "q": "In quale lingua fu scritto il Cantico delle Creature?",
+        "options": [
+          "Italiano moderno",
+          "Volgare umbro",
+          "Latino",
+          "Greco"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 8,
+        "q": "Cosa simboleggia la morte corporale nel Cantico delle Creature?",
+        "options": [
+          "Una punizione divina",
+          "La separazione dai peccati",
+          "La fine inevitabile della vita",
+          "L'inizio della vita eterna"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 9,
+        "q": "Quali creature vengono lodate per la loro umiltà e utilità nel Cantico delle Creature?",
+        "options": [
+          "Il fuoco e l'acqua",
+          "La terra e il sole",
+          "L'acqua e il vento",
+          "Il sole e la luna"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 10,
+        "q": "Cosa accade a coloro che sopportano malattie e sofferenze in pace secondo San Francesco?",
+        "options": [
+          "Sono dimenticati",
+          "Ricevono una ricompensa divina",
+          "Sono puniti dai loro simili",
+          "Vengono canonizzati"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "la-scuola-siciliana",
+    "titolo": "La Scuola Siciliana",
+    "fonte_pagina": 15,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "Quando sorge la Scuola Siciliana?",
+        "options": [
+          "1194",
+          "1260",
+          "1230",
+          "1250"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 2,
+        "q": "Chi fu il principale fondatore della Scuola Siciliana?",
+        "options": [
+          "Pier delle Vigne",
+          "Giacomo da Lentini",
+          "Federico II",
+          "Guido delle Colonne"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 3,
+        "q": "Qual è il tema principale trattato dai poeti della Scuola Siciliana?",
+        "options": [
+          "Guerra e onore",
+          "Avventura e cortesia",
+          "Amore fisico e bellezza",
+          "Religione e fede"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 4,
+        "q": "Quale poeta provenzale influenzò la Scuola Siciliana?",
+        "options": [
+          "Dante Alighieri",
+          "Jaufré Rudel",
+          "Guido Cavalcanti",
+          "Francesco Petrarca"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 5,
+        "q": "Chi è considerato l'inventore del sonetto?",
+        "options": [
+          "Guido delle Colonne",
+          "Giacomo da Lentini",
+          "Jacopone da Todi",
+          "Pier delle Vigne"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 6,
+        "q": "Cosa caratterizza la donna stilizzata cantata dai poeti siciliani?",
+        "options": [
+          "I suoi capelli scuri e occhi neri",
+          "Il trucco e la bellezza fisica",
+          "Il suo carattere forte",
+          "La sua bontà e umiltà"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 7,
+        "q": "Qual è l'influenza della Scuola Siciliana sulla letteratura successiva?",
+        "options": [
+          "Ha ispirato la corrente comico-realistica",
+          "Ha influenzato la Scuola toscana e il Dolce stil novo",
+          "Ha introdotto il romanzo epico",
+          "Ha introdotto il sonetto in Francia"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 8,
+        "q": "Quale evento segnò la fine della Scuola Siciliana?",
+        "options": [
+          "Morte di Federico II",
+          "Battaglia di Benevento",
+          "Caduta dell'Impero Bizantino",
+          "Riforma protestante"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 9,
+        "q": "Quale concezione dell'amore propone Giacomo da Lentini?",
+        "options": [
+          "Un amore basato sulla visione concreta della donna",
+          "Un amore platonico e spirituale",
+          "Un amore esclusivo per la donna ideale",
+          "Un amore cortese e cavalleresco"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 10,
+        "q": "In quale città sorse la Scuola Siciliana?",
+        "options": [
+          "Palermo",
+          "Napoli",
+          "Firenze",
+          "Roma"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "la-scuola-toscana",
+    "titolo": "La Scuola Toscana",
+    "fonte_pagina": 20,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "Quando si diffuse la Scuola Toscana?",
+        "options": [
+          "1194-1210",
+          "1260-1280",
+          "1230-1250",
+          "1300-1320"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "Chi e' uno dei poeti principali della Scuola Toscana?",
+        "options": [
+          "Guido Cavalcanti",
+          "Dante Alighieri",
+          "Guittone d'Arezzo",
+          "Francesco Petrarca"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 3,
+        "q": "Quale tema prevale nella poesia di Guittone d'Arezzo?",
+        "options": [
+          "Amore e bellezza",
+          "Impegno morale e civile",
+          "Amore cortese",
+          "Spiritualita' e religione"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 4,
+        "q": "Quale poeta della Scuola Toscana e' ricordato da Dante?",
+        "options": [
+          "Guittone d'Arezzo",
+          "Bonagiunta Orbicciani",
+          "Pier delle Vigne",
+          "Guido delle Colonne"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 5,
+        "q": "Qual e' la figura retorica piu' usata da Guittone nel suo sonetto \"Tuttor cheo diro' 'gioi', gioiva",
+        "options": [
+          "Similitudine",
+          "Ossimoro",
+          "Anafora"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "dolce-stil-novo",
+    "titolo": "Dolce Stil Novo",
+    "fonte_pagina": 23,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "In quale città nasce il Dolce Stil Novo?",
+        "options": [
+          "Firenze",
+          "Bologna",
+          "Roma",
+          "Pisa"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "Qual è il tema principale del Dolce Stil Novo?",
+        "options": [
+          "L'amore cortese",
+          "La guerra tra nobiltà e borghesia",
+          "La donna come angelo che porta a Dio",
+          "La religione"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 3,
+        "q": "Chi è considerato il caposcuola del Dolce Stil Novo?",
+        "options": [
+          "Dante Alighieri",
+          "Guido Cavalcanti",
+          "Guido Guinizelli",
+          "Lapo Gianni"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 4,
+        "q": "Qual è l'opera manifesto del Dolce Stil Novo?",
+        "options": [
+          "Vita Nova",
+          "Divina Commedia",
+          "Al cor gentil rempaira sempre amore",
+          "Il Decameron"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 5,
+        "q": "In quale anno fu composta l'opera manifesto del Dolce Stil Novo?",
+        "options": [
+          "1265",
+          "1274",
+          "1280",
+          "1300"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 6,
+        "q": "Quale poeta, tra i seguenti, non appartiene al Dolce Stil Novo?",
+        "options": [
+          "Guido Cavalcanti",
+          "Lapo Gianni",
+          "Giacomo da Lentini",
+          "Cino da Pistoia"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 7,
+        "q": "Quale concetto di nobiltà viene proposto nel Dolce Stil Novo?",
+        "options": [
+          "Nobiltà di sangue",
+          "Nobiltà d'animo e di merito personale",
+          "Nobiltà ereditaria",
+          "Nobiltà divina"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 8,
+        "q": "Quale autore si distacca dal Dolce Stil Novo per le sue opere più mature?",
+        "options": [
+          "Guido Cavalcanti",
+          "Dante Alighieri",
+          "Lapo Gianni",
+          "Cino da Pistoia"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 9,
+        "q": "In quale canto della Divina Commedia Dante parla del Dolce Stil Novo?",
+        "options": [
+          "Inferno X",
+          "Purgatorio XXIV",
+          "Paradiso XI",
+          "Inferno V"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 10,
+        "q": "Qual è la funzione della donna nel Dolce Stil Novo?",
+        "options": [
+          "Guidare l'uomo all'amore terreno",
+          "Condurre l'uomo verso Dio",
+          "Portare alla guerra",
+          "Simbolizzare la bellezza fisica"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "dante-alighieri",
+    "titolo": "Dante Alighieri",
+    "fonte_pagina": 34,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "In quale anno nasce Dante Alighieri?",
+        "options": [
+          "1230",
+          "1265",
+          "1280",
+          "1310"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "A quale movimento letterario appartiene Dante?",
+        "options": [
+          "Scuola siciliana",
+          "Corrente comico-realistica",
+          "Dolce stil novo",
+          "Umanesimo"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 3,
+        "q": "Qual è il nome della donna a cui Dante dedica la Vita nova?",
+        "options": [
+          "Gemma Donati",
+          "Laura",
+          "Beatrice",
+          "Vanna"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 4,
+        "q": "Quale incarico politico ricoprì Dante nel 1300?",
+        "options": [
+          "Ambasciatore",
+          "Podestà",
+          "Priore semestrale",
+          "Console"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 5,
+        "q": "Quale opera maggiore di Dante è considerata la sintesi del suo pensiero?",
+        "options": [
+          "Vita nova",
+          "Convivio",
+          "De vulgari eloquentia",
+          "Divina Commedia"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "n": 6,
+        "q": "Quale poeta latino guida Dante attraverso l'Inferno?",
+        "options": [
+          "Ovidio",
+          "Virgilio",
+          "Orazio",
+          "Seneca"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 7,
+        "q": "Quale figura allegorica rappresenta la fede nella Divina Commedia?",
+        "options": [
+          "Matelda",
+          "Virgilio",
+          "Beatrice",
+          "San Bernardo"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 8,
+        "q": "Quale tema centrale è trattato nel De monarchia?",
+        "options": [
+          "L'amore cortese",
+          "L'unificazione linguistica",
+          "La giustizia universale",
+          "La politica fiorentina"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 9,
+        "q": "Qual è il significato del termine 'stellare' che chiude ogni cantica della Divina Commedia?",
+        "options": [
+          "La bellezza del paradiso",
+          "Il potere delle stelle",
+          "La salvezza eterna",
+          "Il viaggio ultraterreno"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 10,
+        "q": "Qual è l'ultima guida di Dante nel suo viaggio attraverso il Paradiso?",
+        "options": [
+          "Beatrice",
+          "Virgilio",
+          "San Bernardo",
+          "Cacciaguida"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "francesco-petrarca",
+    "titolo": "Francesco Petrarca",
+    "fonte_pagina": 40,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "In quale anno nasce Francesco Petrarca?",
+        "options": [
+          "1300",
+          "1304",
+          "1310",
+          "1320"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "Dove si trasferisce la famiglia di Petrarca nel 1311?",
+        "options": [
+          "Avignone",
+          "Firenze",
+          "Bologna",
+          "Arezzo"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 3,
+        "q": "Qual è il nome della donna amata da Petrarca?",
+        "options": [
+          "Beatrice",
+          "Laura",
+          "Gemma",
+          "Vanna"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 4,
+        "q": "Quale opera di Petrarca è una raccolta di poesie scritte in volgare?",
+        "options": [
+          "Africa",
+          "Trionfi",
+          "Canzoniere",
+          "Secretum"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 5,
+        "q": "Qual è il tema principale trattato nel Canzoniere?",
+        "options": [
+          "La politica italiana",
+          "L'amore per Laura",
+          "L'amicizia con Boccaccio",
+          "La corruzione della Curia"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 6,
+        "q": "Qual è il genere del De vita solitaria?",
+        "options": [
+          "Poema epico",
+          "Trattato filosofico",
+          "Dialogo religioso",
+          "Romanzo storico"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 7,
+        "q": "Quale incarico ricevette Petrarca nel 1341?",
+        "options": [
+          "Ambasciatore",
+          "Cappellano",
+          "Laurea poetica",
+          "Console"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 8,
+        "q": "In quale città Petrarca fu incoronato con l'alloro poetico?",
+        "options": [
+          "Parigi",
+          "Firenze",
+          "Roma",
+          "Padova"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 9,
+        "q": "Quale opera di Petrarca è un dialogo tra il poeta e sant'Agostino?",
+        "options": [
+          "Africa",
+          "Secretum",
+          "De remediis utriusque fortunae",
+          "Trionfi"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 10,
+        "q": "In quale anno muore Francesco Petrarca?",
+        "options": [
+          "1370",
+          "1374",
+          "1380",
+          "1390"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "giovanni-boccaccio",
+    "titolo": "Giovanni Boccaccio",
+    "fonte_pagina": 48,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "In quale anno nacque Giovanni Boccaccio?",
+        "options": [
+          "1300",
+          "1313",
+          "1320",
+          "1330"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "Qual è l'opera più famosa di Giovanni Boccaccio?",
+        "options": [
+          "Il Filocolo",
+          "La Commedia",
+          "Il Decameron",
+          "Le Rime"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 3,
+        "q": "In quale città Boccaccio scrisse la maggior parte delle sue opere?",
+        "options": [
+          "Firenze",
+          "Napoli",
+          "Roma",
+          "Milano"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 4,
+        "q": "Quale tema è dominante nel Decameron?",
+        "options": [
+          "La peste",
+          "L'amore tragico",
+          "L'amicizia",
+          "La guerra"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 5,
+        "q": "Quale celebre autore influenzò l'opera di Boccaccio?",
+        "options": [
+          "Dante Alighieri",
+          "Petrarca",
+          "Machiavelli",
+          "Torquato Tasso"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 6,
+        "q": "Quale opera di Boccaccio tratta della vita di Dante?",
+        "options": [
+          "La Vita Nova",
+          "Il Convivio",
+          "Il Trattatello in laude di Dante",
+          "La Divina Commedia"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 7,
+        "q": "In quale anno Boccaccio iniziò a scrivere il Decameron?",
+        "options": [
+          "1340",
+          "1349",
+          "1351",
+          "1360"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 8,
+        "q": "Quale influenza ebbe Petrarca su Boccaccio negli ultimi anni di vita?",
+        "options": [
+          "Lo spinse verso una vita religiosa",
+          "Lo portò a scrivere in volgare",
+          "Lo incoraggiò a studiare i classici",
+          "Lo dissuase dal comporre opere in latino"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 9,
+        "q": "Quale tema Boccaccio criticò nelle sue opere degli ultimi anni?",
+        "options": [
+          "La nobiltà",
+          "Il clero",
+          "I commercianti",
+          "Le donne"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 10,
+        "q": "Dove morì Giovanni Boccaccio nel 1375?",
+        "options": [
+          "Firenze",
+          "Certaldo",
+          "Roma",
+          "Napoli"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "il-cinquecento-e-ludovico-ariosto",
+    "titolo": "Il Cinquecento e Ludovico Ariosto",
+    "fonte_pagina": 56,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "Quale corrente letteraria del Quattrocento continua a svilupparsi nel Cinquecento?",
+        "options": [
+          "Dolce stil novo",
+          "Manierismo",
+          "Petrarchismo",
+          "Barocco"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 2,
+        "q": "Quale evento storico segna l'inizio della Riforma protestante?",
+        "options": [
+          "La scoperta dell'America",
+          "La pubblicazione delle 95 tesi di Martin Lutero",
+          "La conquista di Costantinopoli",
+          "La pace di Westfalia"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 3,
+        "q": "Quale importante opera letteraria è stata scritta da Ludovico Ariosto?",
+        "options": [
+          "Decameron",
+          "Orlando furioso",
+          "Gerusalemme liberata",
+          "Il principe"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 4,
+        "q": "In quale anno fu pubblicata la prima edizione dell'Orlando furioso?",
+        "options": [
+          "1508",
+          "1516",
+          "1521",
+          "1532"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 5,
+        "q": "Quale tema domina l'Orlando furioso?",
+        "options": [
+          "La guerra tra cristiani e saraceni",
+          "La critica alla nobiltà",
+          "La peste in Europa",
+          "La scoperta del Nuovo Mondo"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 6,
+        "q": "Chi tra i seguenti è un autore importante del Cinquecento oltre ad Ariosto?",
+        "options": [
+          "Torquato Tasso",
+          "Dante Alighieri",
+          "Francesco Petrarca",
+          "Giovanni Boccaccio"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 7,
+        "q": "Quale personaggio impazzisce per amore nell'Orlando furioso?",
+        "options": [
+          "Rinaldo",
+          "Bradamante",
+          "Sacripante",
+          "Orlando"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 8,
+        "q": "Qual è il principale centro culturale del Cinquecento in Italia?",
+        "options": [
+          "Firenze",
+          "Roma",
+          "Venezia",
+          "Ferrara"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 9,
+        "q": "Quale importante evento religioso avvenne tra il 1545 e il 1563?",
+        "options": [
+          "La Riforma protestante",
+          "La Controriforma e il Concilio di Trento",
+          "La scomunica di Martin Lutero",
+          "La pace di Augusta"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 10,
+        "q": "Chi tra questi autori cinquecenteschi si dedicò alla scrittura politica?",
+        "options": [
+          "Niccolò Machiavelli",
+          "Ludovico Ariosto",
+          "Torquato Tasso",
+          "Baldassarre Castiglione"
+        ],
+        "correctIndex": null
+      }
+    ]
+  },
+  {
+    "id": "torquato-tasso",
+    "titolo": "Torquato Tasso",
+    "fonte_pagina": 62,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "In quale anno nacque Torquato Tasso?",
+        "options": [
+          "1540",
+          "1544",
+          "1550",
+          "1560"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 2,
+        "q": "Qual è il poema epico più famoso di Torquato Tasso?",
+        "options": [
+          "L'Orlando Furioso",
+          "La Gerusalemme Liberata",
+          "Il Canzoniere",
+          "La Divina Commedia"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 3,
+        "q": "In quale città Tasso compose la maggior parte delle sue opere?",
+        "options": [
+          "Roma",
+          "Ferrara",
+          "Firenze",
+          "Napoli"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 4,
+        "q": "Come si intitola la favola pastorale scritta da Tasso nel 1573?",
+        "options": [
+          "Il Pastore Fido",
+          "Aminta",
+          "Arcadia",
+          "La Mandragola"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 5,
+        "q": "Quale fu uno dei tormenti principali che afflissero Tasso?",
+        "options": [
+          "Problemi economici",
+          "Malattia mentale",
+          "Rivalità letterarie",
+          "Critiche religiose"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 6,
+        "q": "In quale anno fu pubblicata per la prima volta la Gerusalemme Liberata?",
+        "options": [
+          "1570",
+          "1575",
+          "1581",
+          "1593"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 7,
+        "q": "Quale opera rappresenta un rifacimento della Gerusalemme Liberata?",
+        "options": [
+          "La Gerusalemme Conquistata",
+          "Le Rime",
+          "Il Rinaldo",
+          "La Vita di Castruccio Castracani"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 8,
+        "q": "Quale tema centrale è trattato nella Gerusalemme Liberata?",
+        "options": [
+          "Le crociate",
+          "L'amore tra pastori",
+          "La guerra tra cristiani e saraceni",
+          "L'amicizia tra cavalieri"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 9,
+        "q": "Quale caratteristica distingue le Rime di Tasso?",
+        "options": [
+          "Lo stile comico",
+          "La fuga dal petrarchismo",
+          "L'ispirazione epica",
+          "L'uso di dialoghi filosofici"
+        ],
+        "correctIndex": null
+      },
+      {
+        "n": 10,
+        "q": "In quale città Tasso morì nel 1595?",
+        "options": [
+          "Ferrara",
+          "Roma",
+          "Venezia",
+          "Napoli"
+        ],
+        "correctIndex": null
+      }
+    ]
+  },
+  {
+    "id": "niccol-machiavelli",
+    "titolo": "Niccolò Machiavelli",
+    "fonte_pagina": 69,
+    "quiz": [
+      {
+        "n": 1,
+        "q": "In quale anno nacque Niccolò Machiavelli?",
+        "options": [
+          "1459",
+          "1469",
+          "1479",
+          "1489"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 2,
+        "q": "Quale opera è considerata il capolavoro di Machiavelli?",
+        "options": [
+          "Discorsi sopra la prima deca di Tito Livio",
+          "Il Principe",
+          "L'arte della guerra",
+          "Istorie fiorentine"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 3,
+        "q": "In quale anno scrisse Machiavelli Il Principe?",
+        "options": [
+          "1503-1505",
+          "1507-1509",
+          "1512-1513",
+          "1515-1517"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 4,
+        "q": "A chi fu dedicato Il Principe?",
+        "options": [
+          "Giuliano de' Medici",
+          "Lorenzino de' Medici",
+          "Lorenzo il Magnifico",
+          "Cosimo de' Medici"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "n": 5,
+        "q": "Quale tema centrale viene trattato nel Principe?",
+        "options": [
+          "La morale religiosa",
+          "L'arte della guerra",
+          "Il comportamento del sovrano",
+          "L'amicizia tra Stati"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 6,
+        "q": "Quale commedia scrisse Machiavelli?",
+        "options": [
+          "La Mandragola",
+          "La Cassaria",
+          "La Calandria",
+          "Il Galateo"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 7,
+        "q": "Secondo Machiavelli, cosa deve fare un sovrano per mantenere il potere?",
+        "options": [
+          "Seguire sempre le leggi morali",
+          "Comportarsi come gli altri si aspettano",
+          "Essere disposto a usare l'inganno e la violenza",
+          "Essere sempre generoso con i sudditi"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "n": 8,
+        "q": "Cosa intende Machiavelli per 'fortuna'?",
+        "options": [
+          "L'elemento casuale che influisce sugli eventi",
+          "L'abilità di un principe",
+          "La ricchezza di uno Stato",
+          "La protezione divina"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 9,
+        "q": "Quale altra opera di Machiavelli tratta della storia di Firenze?",
+        "options": [
+          "Istorie fiorentine",
+          "Il Decameron",
+          "Il Cortegiano",
+          "De Monarchia"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "n": 10,
+        "q": "Quale pensiero politico promuove Machiavelli?",
+        "options": [
+          "La superiorità della morale cristiana",
+          "L'autonomia della politica dalla morale",
+          "Il pacifismo",
+          "L'uguaglianza tra Stati"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]
